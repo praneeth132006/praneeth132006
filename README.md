@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="assets/hero.svg" width="100%" alt="Praneeth: break it, catch it, fix it" />
+
 <img src="assets/octocat.png" width="230" alt="My Octocat: red bucket hat, blue cape, winking over a cup of coffee" />
 
 # Oh great, another GitHub profile README
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2800&pause=1100&color=E5534B&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Praneeth.+Try+to+contain+yourself.;I+read+phishing+emails+for+fun.+I'm+fine.;Breaking+things.+With+written+permission.+Sadly.;Open+to+work.+Subtle%2C+right%3F" alt="Hi, I'm Praneeth. Try to contain yourself." />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2800&pause=1100&color=E5534B&center=true&vCenter=true&width=830&lines=Ugh.+Learning+to+code+because+AI+won%27t+write+my+malware.;%22I+can%27t+help+with+that.%22+Wow.+Fine.+I%27ll+learn+C.;Even+my+fake+grandma+story+got+rejected.+Rude.;So+now+I+read+documentation.+Like+a+caveman.;Open+to+work.+Someone+has+to+keep+me+busy." alt="Ugh. Learning to code because AI won't write my malware." />
 
 <br>
 
@@ -19,9 +21,7 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
-
-## About me, since you insisted
+<img src="assets/h-about.svg" width="100%" alt="About me, since you insisted" />
 
 <img align="right" src="https://octodex.github.com/images/Professortocat_v2.png" width="190" alt="Professortocat" />
 
@@ -37,7 +37,7 @@ praneeth is not in the sudoers file. This incident will be reported.
 
 <br clear="right" />
 
-## Things I'm allegedly good at
+<img src="assets/h-skills.svg" width="100%" alt="Things I'm allegedly good at" />
 
 <div align="center">
 
@@ -84,9 +84,7 @@ praneeth is not in the sudoers file. This incident will be reported.
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
-
-## Projects I started *and* finished (a miracle)
+<img src="assets/h-projects.svg" width="100%" alt="Projects I started and finished (a miracle)" />
 
 <img align="right" src="https://octodex.github.com/images/manufacturetocat.png" width="200" alt="Manufacturetocat building something on a laptop" />
 
@@ -126,9 +124,7 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 
 </details>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
-
-## Evidence, because "trust me bro" isn't a control
+<img src="assets/h-evidence.svg" width="100%" alt="Evidence, because &quot;trust me bro&quot; isn't a control" />
 
 <img align="right" src="https://octodex.github.com/images/stormtroopocat.png" width="170" alt="Stormtroopocat" />
 
@@ -136,7 +132,7 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 
 <br clear="right" />
 
-## My contribution graph, being shot at
+<img src="assets/h-graph.svg" width="100%" alt="My contribution graph, being shot at" />
 
 <div align="center">
 
@@ -145,8 +141,6 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 <img src="game.gif" width="100%" alt="A spaceship destroying my GitHub contribution graph" />
 
 </div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
 
 <div align="center">
 
@@ -158,3 +152,5 @@ Hiring? [Email me](mailto:praneeth2006.dev@gmail.com). I reply quickly, right af
 Not hiring? Star something. It costs nothing and I have no dignity.
 
 </div>
+
+<img src="assets/footer.svg" width="100%" alt="" />
