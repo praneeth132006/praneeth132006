@@ -49,14 +49,11 @@ praneeth is not in the sudoers file. This incident will be reported.
 <br><br>
 
 <img src="assets/burpsuite.svg" width="70" alt="Burp Suite" />&nbsp;&nbsp;
+<img src="assets/caido.svg" width="70" alt="Caido" />&nbsp;&nbsp;
 <img src="assets/wireshark.svg" width="70" alt="Wireshark" />&nbsp;&nbsp;
 <img src="assets/metasploit.svg" width="70" alt="Metasploit" />&nbsp;&nbsp;
 <img src="assets/linux.svg" width="70" alt="Linux" />&nbsp;&nbsp;
 <img src="assets/owasp.svg" width="70" alt="OWASP" />
-
-<br>
-
-<sub>The logos move. Therefore I am a senior engineer.</sub>
 
 </div>
 
@@ -67,7 +64,7 @@ praneeth is not in the sudoers file. This incident will be reported.
 <td width="25%" align="center" valign="top">
 <img src="https://octodex.github.com/images/spidertocat.png" width="130" alt="Spidertocat" />
 <br><b>Offensive</b><br>
-<sub>Web and network testing on authorised targets. I ask permission first, which really kills the mood.</sub>
+<sub>Web and LLM testing on authorised targets. I ask permission first, which really kills the mood.</sub>
 </td>
 <td width="25%" align="center" valign="top">
 <img src="https://octodex.github.com/images/securitocat.png" width="130" alt="Securitocat" />
@@ -91,7 +88,7 @@ praneeth is not in the sudoers file. This incident will be reported.
 
 ## Projects I started *and* finished (a miracle)
 
-<img align="right" src="https://octodex.github.com/images/mona-the-rivetertocat.png" width="200" alt="Mona the Rivetertocat saying We Can Do It" />
+<img align="right" src="https://octodex.github.com/images/manufacturetocat.png" width="200" alt="Manufacturetocat building something on a laptop" />
 
 ### [Unmask](https://github.com/praneeth132006/Unmask) <img src="https://img.shields.io/github/stars/praneeth132006/Unmask?style=flat-square&logo=github&label=stars&color=E5534B&labelColor=161B22" alt="Unmask stars" />
 
@@ -135,8 +132,6 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 
 <img align="right" src="https://octodex.github.com/images/stormtroopocat.png" width="170" alt="Stormtroopocat" />
 
-**Merged into [SecLists](https://github.com/danielmiessler/SecLists/pull/1344):** I added the password `66668888` to a repo with 75k+ stars. Eight characters. Historic. I'll be signing autographs after the show.
-
 **Write-ups on [Medium](https://medium.com/@praneeth2006.dev):** mostly Caido and PortSwigger labs, written so that future me stops asking past me.
 
 <br clear="right" />
@@ -149,15 +144,12 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 
 <img src="game.gif" width="100%" alt="A spaceship destroying my GitHub contribution graph" />
 
-<sub>A year of hard work, blown up daily by <a href="https://github.com/czl9707/gh-space-shooter">gh-space-shooter</a>. Very healthy metaphor.</sub>
-
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Someone typing at three monitors" />
 <img src="https://octodex.github.com/images/thanktocat.png" width="230" alt="Thanktocat" />
 
 ### You scrolled all the way down. Are you okay?
