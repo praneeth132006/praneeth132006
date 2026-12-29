@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/top.svg" width="100%" alt="" />
+
 
 <img src="assets/octocat.png" width="230" alt="My Octocat: red bucket hat, blue cape, winking over a cup of coffee" />
 
