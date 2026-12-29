@@ -1,309 +1,174 @@
 <div align="center">
 
-# <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35"> Welcome to Praneeth's Digital Universe! 
+<img src="assets/octocat.png" width="230" alt="My Octocat: red bucket hat, blue cape, winking over a cup of coffee" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=3B82F6&center=true&vCenter=true&width=940&lines=Hey%2C+I'm+Praneeth!+%F0%9F%91%8B;Cybersecurity+Enthusiast+%F0%9F%94%92;Network+Security+Explorer+%F0%9F%8C%90;Linux+%26+Python+Developer+%F0%9F%90%A7;Always+Learning%2C+Always+Growing+%F0%9F%9A%80" alt="Typing SVG" />
+# Oh great, another GitHub profile README
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-
-### 🌟 Passionate Developer | 🔐 Security Researcher | 🐧 Linux Enthusiast
-
-<p align="center">
- <!--  <a href="https://www.linkedin.com/in/praneeth132006/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a> -->
-
-  <a href="https://github.com/praneeth132006">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:praneeth2006.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-</div>
-
-
-
-
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32"> About Me
-
-```python
-class Praneeth:
-    def __init__(self):
-        self.location = "Andhra Pradesh, India 🇮🇳"
-        self.current_focus = "Cybersecurity & Network Security"
-        self.education = "Computer Science Student"
-        self.interests = [
-            "Network Security",
-            "Penetration Testing",
-            "Linux System Administration"
-        ]
-        self.fun_fact = "I can trace network packets faster than I can find my keys! 🔍"
-        self.life_philosophy = "Security is not a product, but a process"
-    
-    def get_current_status(self):
-        return {
-            "coding": "🔥 Building secure systems",
-            "exploring": "🌐 Network vulnerabilities",
-            "researching": "🛡️ Latest security threats",
-            "coffee": "☕ Always brewing"
-        }
-    
-    def __str__(self):
-        return f"Security Researcher & Developer from {self.location}"
-
-# Initialize
-me = Praneeth()
-print(me.get_current_status())
-```
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/229223156-143a1d7b-7ac8-43f7-b31f-b985b5ee5142.gif" width="400">
-</div>
-
-## 🎯 What I'm Currently Working On
-
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-### 🔭 Current Focus
-<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="150">
-
-```yaml
-Projects:
-  - Network Traffic Analysis Tools
-  - Security Automation Scripts
-  - Packet Capture & Analysis
-  
-Tools in Use:
-  - Python for automation
-  - Wireshark for analysis
-  - Kali Linux for testing
-```
-
-</td>
-<td align="center" width="50%">
-
-### 🌱 Learning Journey
-<img src="https://png.pngtree.com/png-vector/20250113/ourmid/pngtree-minimalist-design-of-stacked-books-forming-a-staircase-representing-educational-achievement-png-image_15167926.png" width="150">
-
-```yaml
-Current Learning:
-  - Network Protocol Analysis
-  - Linux Kernel Security
-  - Wireshark Deep Dive
-  - C++ System Programming
-  
-Next Goals:
-  - Ethical Hacking
-  - Penetration Testing
-  - Security Certifications
-```
-
-</td>
-</tr>
-</table>
-
-
-
-## 🛠️ Technology Arsenal
-
-<div align="center">
-
-### 💻 Programming Languages
-
-<img height="80" width="80" src="https://cdn.simpleicons.org/python/3776AB" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="80" width="80" src="https://cdn.simpleicons.org/cplusplus/00599C" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-
-### 🐧 Operating Systems & Tools
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2800&pause=1100&color=E5534B&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Praneeth.+Try+to+contain+yourself.;I+read+phishing+emails+for+fun.+I'm+fine.;Breaking+things.+With+written+permission.+Sadly.;Open+to+work.+Subtle%2C+right%3F" alt="Hi, I'm Praneeth. Try to contain yourself." />
 
 <br>
 
-<img height="70" width="70" src="https://cdn.simpleicons.org/linux/FCC624/000" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="70" width="70" src="https://cdn.simpleicons.org/kalilinux/557C94" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="70" width="70" src="https://cdn.simpleicons.org/wireshark/1679A7" />
+<a href="https://www.linkedin.com/in/praneeth132006/"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="62" alt="LinkedIn" /></a>&nbsp;
+<a href="https://x.com/ping_praneeth"><img src="assets/x.svg" width="62" alt="X" /></a>&nbsp;
+<a href="https://discord.com/users/1095959864284561469"><img src="https://user-images.githubusercontent.com/74038190/235294015-47144047-25ab-417c-af1b-6746820a20ff.gif" width="62" alt="Discord" /></a>&nbsp;
+<a href="https://www.youtube.com/channel/UCNrNlHy5Wzm9VM7c5qwSgjA"><img src="https://user-images.githubusercontent.com/74038190/235294007-de441046-823e-4eff-89bf-d4df52858b65.gif" width="62" alt="YouTube" /></a>&nbsp;
+<a href="https://medium.com/@praneeth2006.dev"><img src="assets/medium.svg" width="62" alt="Medium" /></a>&nbsp;
+<a href="https://tryhackme.com/p/cyberbee132006"><img src="assets/tryhackme.svg" width="62" alt="TryHackMe" /></a>&nbsp;
+<a href="mailto:praneeth2006.dev@gmail.com"><img src="assets/email.svg" width="62" alt="Email" /></a>
+
+<sub>Seven ways to reach me, because one would have been reasonable.</sub>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
+
+## About me, since you insisted
+
+<img align="right" src="https://octodex.github.com/images/Professortocat_v2.png" width="190" alt="Professortocat" />
+
+- **Third-year B.Tech CSE (Cyber Security) student at VIT Vellore.** Yes, I know what a firewall is. No, I can't recover your cousin's Instagram.
+- **I build security tools people actually install.** Shocking behaviour from a student, I know.
+- **Top 3% on TryHackMe.** Please hold your applause until the end of the README.
+- **Looking for my first security internship or role** in SOC, VAPT or AppSec. "Entry level, 5 years of experience required" is my favourite genre of fiction.
+
+```console
+praneeth@dev:~$ sudo get-a-social-life
+[sudo] password for praneeth: ********
+praneeth is not in the sudoers file. This incident will be reported.
+```
+
+<br clear="right" />
+
+## Things I'm allegedly good at
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="70" alt="Python" />&nbsp;&nbsp;
+<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="70" alt="JavaScript" />&nbsp;&nbsp;
+<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="70" alt="React" />&nbsp;&nbsp;
+<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="70" alt="Node.js" />&nbsp;&nbsp;
+<img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="70" alt="Git" />&nbsp;&nbsp;
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/3c16d4f2-b757-4c70-8f42-43d5dddd2c36" width="70" alt="Firebase" />
+
+<sub>The logos move. Therefore I am a senior engineer.</sub>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="assets/arsenal.svg" width="100%" alt="Break it: Burp Suite, Caido, Metasploit, Nmap, Nuclei, FFUF, Hydra, hashcat, Shodan, ExifTool. Catch it: Wireshark, Splunk, Elastic Stack, Snort, tcpdump, MITRE ATT&CK, eBPF, OWASP LLM Top 10, Linux. Ship it: TypeScript, Go, C and C++, Next.js, Tailwind CSS, Docker, AWS, Bash, GitHub Actions, CodeQL, Vercel." />
 
-### 🔧 Development Tools
+</div>
 
 <br>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-<img src="https://img.shields.io/badge/Terminal-000000?style=for-the-badge&logo=gnome-terminal&logoColor=white" />
-
-</div>
-
-
-
-## 📊 3D GitHub Contribution Graph
-
-<div align="center">
-  
-![](./profile-3d-contrib/profile-night-rainbow.svg)
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=praneeth132006&custom_title=Praneeth's%20Activity%20Graph&bg_color=0D1117&color=3B82F6&line=3B82F6&point=FFFFFF&area=true&hide_border=true" width="100%">
-
-</div>
-
-
-
-## 📈 GitHub Statistics
-
-<div align="center">
-  
-  
-  <img width="75%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=praneeth132006&layout=compact&hide_border=true&title_color=3B82F6&text_color=c9d1d9&bg_color=0d1117&langs_count=8" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=praneeth132006&theme=github_dark" width="100%"/>
-</div>
-
-
-
-## 💼 Professional Skillset
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-### 🔐 Cybersecurity
-<img src="https://media.giphy.com/avatars/ucfcyber/rT7KnJJ811Cr.gif" width="150">
-
-- Network Security Analysis
-- Packet Capture & Analysis
-- Security Tool Automation
-- Vulnerability Research
-- Linux System Security
-- Network Protocol Understanding
-- Security Script Development
-
-</td>
-<td width="50%" valign="top">
-
-### 💻 Development
-<img src="https://onlinegiftools.com/images/gif/illustrations/create-transparent-gif.png" width="150">
-
-- Python Programming
-- C++ Development
-- Linux System Administration
-- Bash Scripting
-- Command Line Tools
-- System Programming
-- Network Programming
-
-</td>
-</tr>
-</table>
-
-
-
-## 🎓 Learning Path
-
-<div align="center">
 
 <table>
 <tr>
-<td align="center">
-
-### 🎯 Target Certifications
-<img src="https://cdn-icons-png.flaticon.com/512/10771/10771301.png" width="150" />
-
-```yaml
-Security:
-  - CEH (Certified Ethical Hacker)
-  - OSCP (Offensive Security)
-  - CompTIA Security+
-  
-Development:
-  - Python Advanced Certification
-  - C++ Professional
-```
-
+<td width="25%" align="center" valign="top">
+<img src="https://octodex.github.com/images/spidertocat.png" width="130" alt="Spidertocat" />
+<br><b>Offensive</b><br>
+<sub>Web and network testing on authorised targets. I ask permission first, which really kills the mood.</sub>
 </td>
-<td align="center">
-
-### 📚 Current Focus Areas
-<img src="https://cdn.dribbble.com/userupload/23702181/file/original-a3de4db34859ed0c2c4b58a1cba47ece.gif" width="150" />
-
-```yaml
-Learning:
-  - Advanced Python for Security
-  - Network Protocol Deep Dive
-  - Linux Kernel Internals
-  - Wireshark Expert Analysis
-  - C++ System Programming
-  - Penetration Testing
-```
-
+<td width="25%" align="center" valign="top">
+<img src="https://octodex.github.com/images/securitocat.png" width="130" alt="Securitocat" />
+<br><b>Defensive</b><br>
+<sub>SIEM, threat hunting, detection engineering, email forensics. Staring at logs, but professionally.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://octodex.github.com/images/privateinvestocat.jpg" width="130" alt="Private Investocat" />
+<br><b>OSINT</b><br>
+<sub>Dorking, DNS recon, geolocation, breach data. You posted it publicly. I just know how to search.</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://octodex.github.com/images/daftpunktocat-guy.gif" width="130" alt="Daftpunktocat" />
+<br><b>AI &amp; LLM security</b><br>
+<sub>Prompt injection, RAG poisoning, agent abuse. Gaslighting chatbots is now a career path.</sub>
 </td>
 </tr>
 </table>
 
-</div>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
 
+## Projects I started *and* finished (a miracle)
 
+<img align="right" src="https://octodex.github.com/images/mona-the-rivetertocat.png" width="200" alt="Mona the Rivetertocat saying We Can Do It" />
 
-## 🤝 Let's Connect & Collaborate!
+### [Unmask](https://github.com/praneeth132006/Unmask) <img src="https://img.shields.io/github/stars/praneeth132006/Unmask?style=flat-square&logo=github&label=stars&color=E5534B&labelColor=161B22" alt="Unmask stars" />
 
-<div align="center">
+A phishing inspector for Gmail and Outlook on the web. It shows who really sent the email and where each link really goes, and it stops you before you click. It caught **86.5% of 400 real phishing emails** in its published benchmark, and cried wolf on 6% of the legit ones. Still a better record than your uncle.
 
-<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="200" />
+[Chrome](https://chromewebstore.google.com/detail/unmask-%E2%80%94-phishing-email-i/bcogajaabcenbcbfbcgfjmccjdlfklcc) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/unmask-phishing-inspector/) · For the prince who still owes you $4.5 million.
 
-### I'm always excited to collaborate on:
-🔒 **Cybersecurity & Network Security Projects**  
-🐧 **Linux System Tools & Utilities**  
-🐍 **Python Security Automation**  
-📊 **Network Analysis & Monitoring**  
-🛡️ **Security Research & Development**
+### [RedBlueSkills](https://github.com/praneeth132006/RedBlueSkills) <img src="https://img.shields.io/github/stars/praneeth132006/RedBlueSkills?style=flat-square&logo=github&label=stars&color=E5534B&labelColor=161B22" alt="RedBlueSkills stars" />
 
-<br>
+**138 security skills** for AI coding agents, where every attack ships with its detection or fix. CI enforces the pairing, because trusting people to write the boring half has historically gone so well.
 
-### 📫 Reach Out!
+[Website](https://red-blue-skills.vercel.app/)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/praneeth132006/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:praneeth132006@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/praneeth132006">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+### [ForkLeaf](https://github.com/praneeth132006/ForkLeaf) <img src="https://img.shields.io/github/stars/praneeth132006/ForkLeaf?style=flat-square&logo=github&label=stars&color=E5534B&labelColor=161B22" alt="ForkLeaf stars" />
 
-<img src="https://komarev.com/ghpvc/?username=praneeth132006&color=3B82F6&style=for-the-badge&label=PROFILE+VIEWS" />
+Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock-in. The world was desperately short of note-taking apps, so I bravely stepped in.
 
-</div>
+[forkleaf.in](https://www.forkleaf.in/)
 
+<br clear="right" />
 
-<div align="center">
-
-### 🎯 "In the world of zeros and ones, security is the only constant that matters."
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+<details>
+<summary><b>More repos, for the three people who click these</b></summary>
 
 <br>
 
-### ⭐️ From [praneeth132006](https://github.com/praneeth132006) with 💙
+| Project | What it does | Why, though |
+| :-- | :-- | :-- |
+| [NetMap](https://github.com/praneeth132006/NetMap) | Puts every server your computer talks to on a world map | So you can be paranoid *geographically* |
+| [Password-Profiler](https://github.com/praneeth132006/Password-Profiler) | Builds targeted wordlists and hashcat rules for authorised audits | Your dog's name and birth year is not a strategy |
+| [KrnlSentry](https://github.com/praneeth132006/KrnlSentry) | Real-time Linux syscall monitoring with eBPF | User space was too comfortable |
+| [VectorShield](https://github.com/praneeth132006/VectorShield) | Automated red teaming for AI agents and LLM apps | Somebody has to bully the robots |
+| [My-Caido-Setup](https://github.com/praneeth132006/My-Caido-Setup) | Three Caido add-ons for bug bounty | I'd rather build a plugin than click twice |
+| [security-notebooks](https://github.com/praneeth132006/security-notebooks) | 337 chapters of cybersecurity notes | Other people have hobbies |
 
+</details>
 
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
+
+## Evidence, because "trust me bro" isn't a control
+
+<img align="right" src="https://octodex.github.com/images/stormtroopocat.png" width="170" alt="Stormtroopocat" />
+
+| PortSwigger topic | Labs solved | Honest review |
+| :-- | :--: | :-- |
+| Access control | 13 / 13 | Show-off |
+| Authentication | 11 / 14 | So close it's annoying |
+| Cross-site scripting | 4 / 30 | `alert('we do not talk about this')` |
+
+**Merged into [SecLists](https://github.com/danielmiessler/SecLists/pull/1344):** I added the password `66668888` to a repo with 75k+ stars. Eight characters. Historic. I'll be signing autographs after the show.
+
+**Write-ups on [Medium](https://medium.com/@praneeth2006.dev):** mostly Caido and PortSwigger labs, written so that future me stops asking past me.
+
+<br clear="right" />
+
+## My contribution graph, being shot at
+
+<div align="center">
+
+<img src="https://octodex.github.com/images/jetpacktocat.png" width="140" alt="Jetpacktocat" />
+
+<img src="game.gif" width="100%" alt="A spaceship destroying my GitHub contribution graph" />
+
+<sub>A year of hard work, blown up daily by <a href="https://github.com/czl9707/gh-space-shooter">gh-space-shooter</a>. Very healthy metaphor.</sub>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Someone typing at three monitors" />
+<img src="https://octodex.github.com/images/thanktocat.png" width="230" alt="Thanktocat" />
+
+### You scrolled all the way down. Are you okay?
+
+Hiring? [Email me](mailto:praneeth2006.dev@gmail.com). I reply quickly, right after inspecting your headers.<br>
+Not hiring? Star something. It costs nothing and I have no dignity.
+
+<sub>Octocats from the <a href="https://octodex.github.com/">GitHub Octodex</a>. GIFs from <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool GIFs for GitHub</a>. Bad jokes are my own work.</sub>
 
 </div>
