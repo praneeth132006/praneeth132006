@@ -13,10 +13,9 @@
 <a href="https://discord.com/users/1095959864284561469"><img src="https://user-images.githubusercontent.com/74038190/235294015-47144047-25ab-417c-af1b-6746820a20ff.gif" width="62" alt="Discord" /></a>&nbsp;
 <a href="https://www.youtube.com/channel/UCNrNlHy5Wzm9VM7c5qwSgjA"><img src="https://user-images.githubusercontent.com/74038190/235294007-de441046-823e-4eff-89bf-d4df52858b65.gif" width="62" alt="YouTube" /></a>&nbsp;
 <a href="https://medium.com/@praneeth2006.dev"><img src="assets/medium.svg" width="62" alt="Medium" /></a>&nbsp;
-<a href="https://tryhackme.com/p/cyberbee132006"><img src="assets/tryhackme.svg" width="62" alt="TryHackMe" /></a>&nbsp;
 <a href="mailto:praneeth2006.dev@gmail.com"><img src="assets/email.svg" width="62" alt="Email" /></a>
 
-<sub>Seven ways to reach me, because one would have been reasonable.</sub>
+<sub>Six ways to reach me, because one would have been reasonable.</sub>
 
 </div>
 
@@ -28,7 +27,6 @@
 
 - **Third-year B.Tech CSE (Cyber Security) student at VIT Vellore.** Yes, I know what a firewall is. No, I can't recover your cousin's Instagram.
 - **I build security tools people actually install.** Shocking behaviour from a student, I know.
-- **Top 3% on TryHackMe.** Please hold your applause until the end of the README.
 - **Looking for my first security internship or role** in SOC, VAPT or AppSec. "Entry level, 5 years of experience required" is my favourite genre of fiction.
 
 ```console
@@ -44,17 +42,21 @@ praneeth is not in the sudoers file. This incident will be reported.
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="70" alt="Python" />&nbsp;&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="70" alt="JavaScript" />&nbsp;&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="70" alt="React" />&nbsp;&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="70" alt="Node.js" />&nbsp;&nbsp;
 <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="70" alt="Git" />&nbsp;&nbsp;
+<img src="assets/aws.svg" width="70" alt="AWS" />&nbsp;&nbsp;
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/3c16d4f2-b757-4c70-8f42-43d5dddd2c36" width="70" alt="Firebase" />
-
-<sub>The logos move. Therefore I am a senior engineer.</sub>
 
 <br><br>
 
-<img src="assets/arsenal.svg" width="100%" alt="Break it: Burp Suite, Caido, Metasploit, Nmap, Nuclei, FFUF, Hydra, hashcat, Shodan, ExifTool. Catch it: Wireshark, Splunk, Elastic Stack, Snort, tcpdump, MITRE ATT&CK, eBPF, OWASP LLM Top 10, Linux. Ship it: TypeScript, Go, C and C++, Next.js, Tailwind CSS, Docker, AWS, Bash, GitHub Actions, CodeQL, Vercel." />
+<img src="assets/burpsuite.svg" width="70" alt="Burp Suite" />&nbsp;&nbsp;
+<img src="assets/wireshark.svg" width="70" alt="Wireshark" />&nbsp;&nbsp;
+<img src="assets/metasploit.svg" width="70" alt="Metasploit" />&nbsp;&nbsp;
+<img src="assets/linux.svg" width="70" alt="Linux" />&nbsp;&nbsp;
+<img src="assets/owasp.svg" width="70" alt="OWASP" />
+
+<br>
+
+<sub>The logos move. Therefore I am a senior engineer.</sub>
 
 </div>
 
@@ -133,12 +135,6 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 
 <img align="right" src="https://octodex.github.com/images/stormtroopocat.png" width="170" alt="Stormtroopocat" />
 
-| PortSwigger topic | Labs solved | Honest review |
-| :-- | :--: | :-- |
-| Access control | 13 / 13 | Show-off |
-| Authentication | 11 / 14 | So close it's annoying |
-| Cross-site scripting | 4 / 30 | `alert('we do not talk about this')` |
-
 **Merged into [SecLists](https://github.com/danielmiessler/SecLists/pull/1344):** I added the password `66668888` to a repo with 75k+ stars. Eight characters. Historic. I'll be signing autographs after the show.
 
 **Write-ups on [Medium](https://medium.com/@praneeth2006.dev):** mostly Caido and PortSwigger labs, written so that future me stops asking past me.
@@ -168,7 +164,5 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 
 Hiring? [Email me](mailto:praneeth2006.dev@gmail.com). I reply quickly, right after inspecting your headers.<br>
 Not hiring? Star something. It costs nothing and I have no dignity.
-
-<sub>Octocats from the <a href="https://octodex.github.com/">GitHub Octodex</a>. GIFs from <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool GIFs for GitHub</a>. Bad jokes are my own work.</sub>
 
 </div>
