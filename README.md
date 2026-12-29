@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/top.svg" width="100%" alt="" />
+
 
 <img src="assets/octocat.png" width="230" alt="My Octocat: red bucket hat, blue cape, winking over a cup of coffee" />
 
@@ -40,6 +40,20 @@ praneeth is not in the sudoers file. This incident will be reported.
 ```
 
 <br clear="right" />
+
+<br>
+
+<code>praneeth@dev:~$ tail -f /var/log/my-life</code>
+
+## A day in my life (leaked CCTV footage)
+
+<div align="center">
+
+<img src="assets/octocat-coder.gif" width="100%" alt="My Octocat writes code, hits an error, punches the keyboard, goes to sleep, dreams up the fix and gets back to work" />
+
+<sub><code>09:00</code> write code &nbsp;·&nbsp; <code>09:04</code> ERROR &nbsp;·&nbsp; <code>09:05</code> violence &nbsp;·&nbsp; <code>09:06</code> nap &nbsp;·&nbsp; <code>03:00</code> fix it in a dream &nbsp;·&nbsp; repeat</sub>
+
+</div>
 
 <br>
 
