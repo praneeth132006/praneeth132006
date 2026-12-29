@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Praneeth: break it, catch it, fix it" />
+<img src="assets/top.svg" width="100%" alt="" />
 
 <img src="assets/octocat.png" width="230" alt="My Octocat: red bucket hat, blue cape, winking over a cup of coffee" />
 
@@ -21,7 +21,11 @@
 
 </div>
 
-<img src="assets/h-about.svg" width="100%" alt="About me, since you insisted" />
+<br>
+
+<code>praneeth@dev:~$ whoami</code>
+
+## About me, since you insisted
 
 <img align="right" src="https://octodex.github.com/images/Professortocat_v2.png" width="190" alt="Professortocat" />
 
@@ -37,7 +41,11 @@ praneeth is not in the sudoers file. This incident will be reported.
 
 <br clear="right" />
 
-<img src="assets/h-skills.svg" width="100%" alt="Things I'm allegedly good at" />
+<br>
+
+<code>praneeth@dev:~$ ls ~/skills</code>
+
+## Things I'm allegedly good at
 
 <div align="center">
 
@@ -84,7 +92,11 @@ praneeth is not in the sudoers file. This incident will be reported.
 </tr>
 </table>
 
-<img src="assets/h-projects.svg" width="100%" alt="Projects I started and finished (a miracle)" />
+<br>
+
+<code>praneeth@dev:~$ git log --merged</code>
+
+## Projects I started *and* finished (a miracle)
 
 <img align="right" src="https://octodex.github.com/images/manufacturetocat.png" width="200" alt="Manufacturetocat building something on a laptop" />
 
@@ -124,7 +136,11 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 
 </details>
 
-<img src="assets/h-evidence.svg" width="100%" alt="Evidence, because &quot;trust me bro&quot; isn't a control" />
+<br>
+
+<code>praneeth@dev:~$ cat evidence.log</code>
+
+## Evidence, because "trust me bro" isn't a control
 
 <img align="right" src="https://octodex.github.com/images/stormtroopocat.png" width="170" alt="Stormtroopocat" />
 
@@ -132,7 +148,11 @@ Markdown notes that live in *your own* GitHub repo. Offline-first, free, no lock
 
 <br clear="right" />
 
-<img src="assets/h-graph.svg" width="100%" alt="My contribution graph, being shot at" />
+<br>
+
+<code>praneeth@dev:~$ ./shoot --my-effort</code>
+
+## My contribution graph, being shot at
 
 <div align="center">
 
